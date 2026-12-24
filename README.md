@@ -327,7 +327,3 @@ BLOGIFY/
 - Create a new issue for bugs or feature requests
 
 ---
-
-
-
-*Built with ❤️ for learning and demonstration purposes*
