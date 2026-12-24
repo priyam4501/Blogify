@@ -1,4 +1,4 @@
-# 📝 Blogify - Blog Management System
+# 📝 Blogify
 
 A **full-stack Blog Management System** built using **React (Frontend)** and **Spring Boot (Backend)** with **JWT-based authentication**.  
 This project demonstrates real-world authentication, secure APIs, and clean frontend-backend integration.
